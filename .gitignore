@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Liferay bundles
+bundles/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
